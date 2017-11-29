@@ -1,0 +1,12 @@
+# Verkefni stofnað: 20.11.2017
+
+***
+
+## ~23.11.2017: Var commitað docs folder á github og þar afleiðandi stofnað https://dabbikarls.github.io/Github_Verkefni/prufa.html.
+
+***
+
+## 29.11.2017 Byrjuðum við almennilega á verkefninu og vefsíðunni.
+
+***
+
