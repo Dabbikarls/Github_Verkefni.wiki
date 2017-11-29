@@ -1,3 +1,3 @@
-Ívar tekur 70% af vefsíðunni og 30% Af github verkefninu.
+Ívar tekur 70% af vefsíðunni og 30% Af wiki verkefninu.
 
-Davíð tekur 70% af github verkefninu og 30% af vefsíðunni.
+Davíð tekur 70% af wiki verkefninu og 30% af vefsíðunni.
