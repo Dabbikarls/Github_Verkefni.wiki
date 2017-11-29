@@ -7,6 +7,7 @@
 ***
 
 ## 29.11.2017 Byrjuðum við almennilega á verkefninu og vefsíðunni.
+Samvinna gengur vel.
 
 ***
 
