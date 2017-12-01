@@ -12,4 +12,6 @@ Samvinna gengur vel.
 ***
 
 ## 1.12.2017 Vefsíðan er að vera búin.
+Búinn að bæta við mynd og einnig meiri texta á síðuna.
+
 
