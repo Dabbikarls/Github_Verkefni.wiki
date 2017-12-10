@@ -2,7 +2,7 @@
 
 ***
 
-## ~23.11.2017: Var commitað docs folder á github og þar afleiðandi stofnað https://dabbikarls.github.io/Github_Verkefni/prufa.html.
+## ~23.11.2017: Var commitað docs folder á github og þar afleiðandi stofnað https://dabbikarls.github.io/Github_Verkefni/index.html.
 
 ***
 
